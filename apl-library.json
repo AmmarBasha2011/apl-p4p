@@ -3,7 +3,7 @@
  "package": "p4p",
  "version": "1.0.0",
  "title": "مكتبة p4p للغة APL",
- "description": "مكتبة p4p للغة APL. كلمات عربية للغة APL تلف حزمة p4p.",
+ "description": "الوصول إلى متغيّرات PVAccess بأسماء عربية: العميل غير المتزامن والقيم.",
  "entry": "p4p_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
